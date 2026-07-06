@@ -1,4 +1,4 @@
-# R code for: Cystatin C outperforms TyG index and traditional lipid ratios in predicting multi-vessel coronary disease in type 2 diabetes.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21217302.svg)](https://doi.org/10.5281/zenodo.21217302)# R code for: Cystatin C outperforms TyG index and traditional lipid ratios in predicting multi-vessel coronary disease in type 2 diabetes.
 
 **Authors:** Cuijun Pang, Xuemei Zhou, et al.
 
